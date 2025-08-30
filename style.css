@@ -57,7 +57,6 @@ h1 {
     letter-spacing: .3px;
 }
 
-
 .row {
     display: flex;
     gap: 10px;
@@ -110,7 +109,6 @@ button.ghost {
     color: var(--muted);
 }
 
-
 .controls {
     padding: 8px 20px 18px;
     display: flex;
@@ -136,7 +134,6 @@ button.ghost {
     color: #fff;
 }
 
-
 main {
     padding: 10px;
 }
@@ -148,7 +145,6 @@ ul {
     display: grid;
     gap: 8px;
 }
-
 
 .item {
     display: grid;
@@ -164,7 +160,6 @@ ul {
 .item:hover {
     border-color: rgba(148, 163, 184, .35);
 }
-
 
 .check {
     appearance: none;
@@ -189,7 +184,6 @@ ul {
     font-weight: 800;
 }
 
-
 .label {
     inline-size: 100%;
     word-break: break-word;
@@ -199,7 +193,6 @@ ul {
     text-decoration: line-through;
     color: #7c869a;
 }
-
 
 .remove {
     background: transparent;
@@ -212,7 +205,6 @@ ul {
     background: rgba(239, 68, 68, .08);
 }
 
-
 footer {
     padding: 14px 20px 20px;
     display: flex;
@@ -221,7 +213,6 @@ footer {
     color: var(--muted);
     font-size: 14px;
 }
-
 
 @media (max-width: 520px) {
     .row {
